@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chelsea Ndikum - Platform Engineer</title>
+<title>Chelsea Ndikum | DevOps Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -202,6 +202,26 @@ footer{padding:2rem 5vw;border-top:1px solid var(--border);display:flex;align-it
   .hero-meta{gap:0.9rem}
   .hm-num{font-size:1.3rem}
 }
+
+.hero-award{display:flex;align-items:flex-start;gap:12px;background:var(--navy-card);border:1px solid var(--border2);border-radius:10px;padding:12px 16px;margin-bottom:2.2rem;max-width:540px;text-align:left}
+.ha-icon{font-size:1.2rem;line-height:1.4}
+.ha-title{font-size:0.86rem;font-weight:600;color:var(--white);line-height:1.4}
+.ha-sub{font-family:'DM Mono',monospace;font-size:0.64rem;color:var(--muted);letter-spacing:0.05em;text-transform:uppercase;margin-top:3px}
+h3.about-label{font-family:'DM Mono',monospace;font-size:0.68rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin:1.8rem 0 0.4rem}
+h3.about-label:first-child{margin-top:0}
+.about-body .exp-points{margin-top:0.8rem}
+.rec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.rec-card{background:var(--navy-card);border:1px solid var(--border);border-radius:12px;padding:2rem;transition:border-color .2s,background .2s}
+.rec-card:hover{border-color:var(--border2);background:var(--navy-card2)}
+.rec-icon{font-size:1.6rem;display:block;margin-bottom:0.8rem}
+.rec-kicker{font-family:'DM Mono',monospace;font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);margin-bottom:0.5rem}
+.rec-title{font-family:'DM Serif Display',serif;font-size:1.3rem;color:var(--white);line-height:1.25;margin-bottom:0.7rem}
+.rec-text{font-size:0.92rem;color:var(--muted);font-weight:300;line-height:1.8}
+.learn-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.learn-tag{display:inline-block;margin-bottom:0.8rem;font-family:'DM Mono',monospace;font-size:0.65rem;letter-spacing:0.08em;text-transform:uppercase;padding:3px 9px;border-radius:4px;background:rgba(245,158,11,0.08);color:#fcd34d;border:1px solid rgba(252,211,77,0.15)}
+@media(max-width:900px){.rec-grid,.learn-grid{grid-template-columns:1fr}.hero-award{margin-left:auto;margin-right:auto}}
+@media(max-width:600px){.rec-card{padding:1.5rem}.ha-title{font-size:0.8rem}}
+
 </style>
 </head>
 <body>
@@ -217,20 +237,26 @@ footer{padding:2rem 5vw;border-top:1px solid var(--border);display:flex;align-it
   </ul>
 </nav>
 
-<!-- HERO -->
 <section id="hero">
   <div class="hero-bg"></div>
   <div class="hero-grid"></div>
   <div class="hero-left">
     <div class="status-pill">
       <span class="dot-green"></span>
-      Open to Platform Engineer and Cloud Engineering roles
+      Open to DevOps, Platform and Cloud roles
     </div>
     <h1>Chelsea<br><span class="name-italic">Ndikum.</span></h1>
-    <p class="hero-role">Platform Engineer &nbsp;&middot;&nbsp; GCP &middot; AWS &middot; Terraform &middot; Kubernetes</p>
+    <p class="hero-role">DevOps Engineer &nbsp;&middot;&nbsp; AWS &middot; Terraform &middot; CI/CD &middot; Kubernetes</p>
     <p class="hero-summary">
-      I build the platforms that engineering teams depend on to ship <strong>faster and more reliably</strong>. Cloud infrastructure, CI/CD, automation and developer experience, delivered at enterprise scale. Currently at <strong>Nationwide Building Society</strong>, a FTSE 100 organisation.
+      I build the delivery systems that let engineering teams <strong>ship fast without losing sleep over it</strong>. Currently at <strong>Nationwide Building Society</strong>, owning how software moves from commit to production across 6+ teams.
     </p>
+    <div class="hero-award">
+      <span class="ha-icon">&#127942;</span>
+      <div>
+        <div class="ha-title">Rising Star of the Year, Finance and Professional Services</div>
+        <div class="ha-sub">Computing Women in Tech Excellence Awards 2026</div>
+      </div>
+    </div>
     <div class="hero-cta">
       <a href="#projects" class="btn-p">View Projects &nbsp;&darr;</a>
       <a href="#contact" class="btn-s">Contact Me</a>
@@ -258,97 +284,104 @@ footer{padding:2rem 5vw;border-top:1px solid var(--border);display:flex;align-it
   </div>
 </section>
 
-<!-- ABOUT -->
 <section id="about" class="alt-bg">
   <div class="inner">
     <p class="s-eyebrow">About Me</p>
-    <h2>Platform Engineer.<br>Cloud builder.</h2>
+    <h2>I build the systems<br>engineers rely on.</h2>
     <div class="about-grid">
       <div class="about-body">
-        <p>I am a <strong>Platform Engineer with around four years of experience</strong> building cloud infrastructure and developer platforms in enterprise environments. I started in software engineering, moved through database administration at Bet365, and now work on CI/CD platforms and cloud infrastructure at Nationwide Building Society, one of the UK's largest financial institutions.</p>
-        <p>My day-to-day at Nationwide involves designing and running CI/CD pipelines with GitHub Actions and Jenkins, provisioning infrastructure with Terraform, and working closely with engineering teams to improve how they ship software. A piece of work I led recently was migrating from self-hosted EC2 runners to managed cloud-hosted runners, which cut infrastructure overhead and gave teams a more reliable, scalable pipeline setup.</p>
-        <p>Alongside my AWS and Terraform work, I am actively building hands-on GCP experience. I have been deploying containerised workloads on GKE, configuring VPCs and IAM policies, building pipelines with Cloud Build, and using GCP Operations Suite for monitoring. I am working towards the <strong>Google Cloud Associate Cloud Engineer</strong> certification, expected Q3 2026.</p>
-        <p>I enjoy the parts of platform engineering that directly affect how engineers work day to day. Fewer manual steps, faster feedback, systems that just work. That is what I am focused on.</p>
+        <h3 class="about-label">Who I am</h3>
+        <p>I am a <strong>DevOps Engineer in Manchester, UK</strong>, and I build the delivery systems that let engineering teams ship fast without losing sleep over it. I have worked across code, data and infrastructure, so I design for how the whole system behaves.</p>
+
+        <h3 class="about-label">What I do now</h3>
+        <p>At Nationwide Building Society, I own how software moves from commit to production across 6+ engineering teams, using GitHub Actions, Jenkins and Terraform. The results:</p>
+        <ul class="exp-points">
+          <li>Cut deployment failure rates by around <strong>30%</strong></li>
+          <li>Saved an estimated <strong>15+ hours per sprint</strong> through self-serve release automation</li>
+          <li>Led the move from self-hosted EC2 runners to managed cloud-hosted runners, cutting cost and improving scalability</li>
+          <li>Built monitoring and alerting with Prometheus, Grafana and CloudWatch</li>
+        </ul>
+
+        <h3 class="about-label">How I got here</h3>
+        <p>Software engineer, then production database administration at Bet365 (99.99% SLA, around 20% faster queries), then DevOps. That path is why I care so much about reliability, and about the engineers on the receiving end of every platform decision.</p>
+
+        <h3 class="about-label">Where I am heading</h3>
+        <p>AI is changing what teams need from the platform underneath them. I am building skills in LLM applications, AI agents and MLOps, focused on the pipelines, monitoring and safeguards that make AI reliable in production. I see AI as a new workload that needs strong DevOps thinking, not a replacement for it. I am pairing that with deeper AWS architecture work and studying for Google Cloud certification.</p>
+
+        <h3 class="about-label">What I care about</h3>
+        <p>Visibility, confidence and growing the next generation of engineers. I mentor junior engineers, recently spoke at Empower Together on &ldquo;Your Work Deserves to Be Seen: Building Visibility and Confidence in Tech&rdquo;, and was honoured to be named Rising Star of the Year (Financial and Professional Services) at the Women in Tech Excellence Awards. Great engineering is only half of a career. The other half is making sure people can see it.</p>
       </div>
       <div class="about-chips">
-        <div class="chip"><div class="chip-icon">&#9729;</div><div><div class="chip-main">GCP and AWS Cloud</div><div class="chip-sub">GKE &middot; Compute Engine &middot; EC2 &middot; IAM &middot; S3 &middot; VPC</div></div></div>
-        <div class="chip"><div class="chip-icon">&#9889;</div><div><div class="chip-main">CI/CD Platform Engineering</div><div class="chip-sub">GitHub Actions &middot; Jenkins &middot; Cloud Build &middot; GitOps</div></div></div>
-        <div class="chip"><div class="chip-icon">&#128736;</div><div><div class="chip-main">Infrastructure as Code</div><div class="chip-sub">Terraform &middot; Cloud-agnostic modules &middot; GCP provider</div></div></div>
-        <div class="chip"><div class="chip-icon">&#128230;</div><div><div class="chip-main">Containers and Orchestration</div><div class="chip-sub">Docker &middot; Kubernetes &middot; GKE &middot; Container lifecycle</div></div></div>
-        <div class="chip"><div class="chip-icon">&#128202;</div><div><div class="chip-main">Monitoring and Observability</div><div class="chip-sub">Grafana &middot; Prometheus &middot; CloudWatch &middot; ELK &middot; GCP Ops</div></div></div>
+        <div class="chip"><div class="chip-icon">&#9729;</div><div><div class="chip-main">AWS Cloud Infrastructure</div><div class="chip-sub">EC2 &middot; IAM &middot; S3 &middot; VPC &middot; CloudWatch</div></div></div>
+        <div class="chip"><div class="chip-icon">&#9889;</div><div><div class="chip-main">CI/CD Platform Engineering</div><div class="chip-sub">GitHub Actions &middot; Jenkins &middot; Release automation</div></div></div>
+        <div class="chip"><div class="chip-icon">&#128736;</div><div><div class="chip-main">Infrastructure as Code</div><div class="chip-sub">Terraform &middot; Reusable modules &middot; State management</div></div></div>
+        <div class="chip"><div class="chip-icon">&#128230;</div><div><div class="chip-main">Containers</div><div class="chip-sub">Docker &middot; Kubernetes</div></div></div>
+        <div class="chip"><div class="chip-icon">&#128202;</div><div><div class="chip-main">Monitoring and Observability</div><div class="chip-sub">Grafana &middot; Prometheus &middot; CloudWatch &middot; ELK</div></div></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SKILLS -->
 <section id="skills">
   <div class="inner">
     <p class="s-eyebrow">Skills and Technologies</p>
-    <h2>Everything needed<br>to run a modern platform.</h2>
-    <p class="s-lead">Hands-on across cloud, containers, automation and observability. Built for multi-cloud environments.</p>
+    <h2>The tools I work<br>with every day.</h2>
+    <p class="s-lead">Cloud, CI/CD, infrastructure as code, containers and observability, used together to keep delivery fast and reliable.</p>
     <div class="skills-grid">
       <div class="skill-cat">
-        <div class="sk-head"><div class="sk-icon">&#9729;</div><span class="sk-title">Cloud Platforms</span></div>
-        <div class="sk-tags">
-          <span class="tag accent">GCP</span><span class="tag accent">GKE</span><span class="tag accent">Cloud Build</span><span class="tag accent">Compute Engine</span>
-          <span class="tag">AWS</span><span class="tag">EC2</span><span class="tag">S3</span><span class="tag">IAM</span><span class="tag">VPC</span><span class="tag">CloudWatch</span>
-        </div>
+        <div class="sk-head"><div class="sk-icon">&#9729;</div><span class="sk-title">Cloud</span></div>
+        <div class="sk-tags"><span class="tag">AWS</span><span class="tag">EC2</span><span class="tag">S3</span><span class="tag">IAM</span><span class="tag">VPC</span><span class="tag">CloudWatch</span><span class="tag muted">GCP (studying)</span></div>
       </div>
       <div class="skill-cat">
         <div class="sk-head"><div class="sk-icon">&#9881;</div><span class="sk-title">CI/CD and Automation</span></div>
-        <div class="sk-tags"><span class="tag green">GitHub Actions</span><span class="tag green">Jenkins</span><span class="tag green">Cloud Build</span><span class="tag green">GitOps</span><span class="tag green">Release Automation</span></div>
+        <div class="sk-tags"><span class="tag green">GitHub Actions</span><span class="tag green">Jenkins</span><span class="tag green">GitOps</span><span class="tag green">Release Automation</span></div>
       </div>
       <div class="skill-cat">
         <div class="sk-head"><div class="sk-icon">&#128736;</div><span class="sk-title">Infrastructure as Code</span></div>
-        <div class="sk-tags"><span class="tag accent">Terraform</span><span class="tag accent">GCP Provider</span><span class="tag accent">Cloud-agnostic Modules</span><span class="tag accent">State Backends</span></div>
+        <div class="sk-tags"><span class="tag accent">Terraform</span><span class="tag accent">Reusable Modules</span><span class="tag accent">State Backends</span></div>
       </div>
       <div class="skill-cat">
-        <div class="sk-head"><div class="sk-icon">&#128230;</div><span class="sk-title">Containers and Orchestration</span></div>
-        <div class="sk-tags"><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">GKE</span><span class="tag">Container Registries</span></div>
+        <div class="sk-head"><div class="sk-icon">&#128230;</div><span class="sk-title">Containers</span></div>
+        <div class="sk-tags"><span class="tag">Docker</span><span class="tag">Kubernetes</span></div>
       </div>
       <div class="skill-cat">
-        <div class="sk-head"><div class="sk-icon">&#128202;</div><span class="sk-title">Monitoring and Observability</span></div>
-        <div class="sk-tags"><span class="tag green">Grafana</span><span class="tag green">Prometheus</span><span class="tag green">CloudWatch</span><span class="tag green">ELK Stack</span><span class="tag green">GCP Ops Suite</span></div>
+        <div class="sk-head"><div class="sk-icon">&#128202;</div><span class="sk-title">Monitoring</span></div>
+        <div class="sk-tags"><span class="tag green">Grafana</span><span class="tag green">Prometheus</span><span class="tag green">CloudWatch</span><span class="tag green">ELK Stack</span></div>
       </div>
       <div class="skill-cat">
         <div class="sk-head"><div class="sk-icon">&#128187;</div><span class="sk-title">Scripting and Databases</span></div>
-        <div class="sk-tags"><span class="tag muted">Python</span><span class="tag muted">Bash</span><span class="tag muted">PowerShell</span><span class="tag muted">SQL Server</span><span class="tag muted">MongoDB</span><span class="tag muted">Git</span></div>
+        <div class="sk-tags"><span class="tag muted">Python</span><span class="tag muted">Bash</span><span class="tag muted">PowerShell</span><span class="tag muted">Git</span><span class="tag muted">SQL Server</span><span class="tag muted">MongoDB</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PROJECTS -->
 <section id="projects" class="alt-bg">
   <div class="inner">
     <p class="s-eyebrow">Key Projects</p>
-    <h2>Real problems.<br>Real outcomes.</h2>
-    <p class="s-lead">Platform and infrastructure work delivered at enterprise scale across a FTSE 100 financial institution.</p>
+    <h2>Selected work<br>at Nationwide.</h2>
+    <p class="s-lead">Platform work delivered across 6+ engineering teams at a FTSE 100 financial institution.</p>
     <div class="projects-grid">
 
       <div class="project-card">
         <div class="proj-left">
           <p class="proj-num">Project 01</p>
-          <h3 class="proj-title">CI/CD Pipeline Optimisation at Scale</h3>
-          <div class="proj-tools">
-            <span class="tag green">GitHub Actions</span><span class="tag green">Jenkins</span><span class="tag accent">Terraform</span><span class="tag muted">Bash</span>
-          </div>
+          <h3 class="proj-title">CI/CD Pipeline Optimisation</h3>
+          <div class="proj-tools"><span class="tag green">GitHub Actions</span><span class="tag green">Jenkins</span><span class="tag accent">Terraform</span></div>
         </div>
         <div class="proj-right">
           <div class="proj-block">
-            <p class="pb-label">The Problem</p>
-            <p class="pb-text">Nationwide's CI/CD pipelines were experiencing high failure rates and slow release cycles, affecting six or more engineering teams and creating a bottleneck that slowed product delivery across the organisation.</p>
+            <p class="pb-label">Problem</p>
+            <p class="pb-text">Deployment failures were slowing releases for six or more engineering teams, and every failed run cost people time and confidence.</p>
           </div>
           <div class="proj-block">
-            <p class="pb-label">What I Did</p>
-            <p class="pb-text">Architected and optimised CI/CD pipelines using <strong>GitHub Actions and Jenkins</strong>, targeting the root causes of pipeline failures through better configuration, retry logic, and environment consistency. Introduced structured pipeline patterns that teams could adopt and extend themselves.</p>
+            <p class="pb-label">What I did</p>
+            <p class="pb-text">Architected and optimised the CI/CD pipelines using <strong>GitHub Actions and Jenkins</strong>, tackling the causes of failed deployments and giving teams a more consistent way to build and release.</p>
           </div>
           <div class="proj-block">
             <p class="pb-label">Impact</p>
-            <div class="impact-bar">Reduced deployment failure rates by approximately 30%</div>
-            <div class="impact-bar">Accelerated release cadence across 6 or more engineering teams</div>
-            <div class="impact-bar">Teams could self-serve releases with greater confidence</div>
+            <div class="impact-bar">Deployment failure rates down by around 30%</div>
+            <div class="impact-bar">Faster release cadence across 6+ teams</div>
           </div>
         </div>
       </div>
@@ -356,25 +389,22 @@ footer{padding:2rem 5vw;border-top:1px solid var(--border);display:flex;align-it
       <div class="project-card">
         <div class="proj-left">
           <p class="proj-num">Project 02</p>
-          <h3 class="proj-title">Runner Migration to Managed Cloud Infrastructure</h3>
-          <div class="proj-tools">
-            <span class="tag">AWS EC2</span><span class="tag accent">GCP Cloud Build</span><span class="tag accent">Terraform</span><span class="tag muted">Bash</span>
-          </div>
+          <h3 class="proj-title">Runner Migration to Managed Infrastructure</h3>
+          <div class="proj-tools"><span class="tag">AWS EC2</span><span class="tag green">GitHub Actions</span><span class="tag accent">Terraform</span></div>
         </div>
         <div class="proj-right">
           <div class="proj-block">
-            <p class="pb-label">The Problem</p>
-            <p class="pb-text">Self-hosted EC2 runners required constant maintenance, carried persistent infrastructure costs, and created scaling problems during peak demand. The setup was slowing teams down and costing more than it should.</p>
+            <p class="pb-label">Problem</p>
+            <p class="pb-text">Self-hosted EC2 runners carried ongoing maintenance and infrastructure cost, and they were hard to scale when demand peaked.</p>
           </div>
           <div class="proj-block">
-            <p class="pb-label">What I Did</p>
-            <p class="pb-text">Led the strategic migration from self-hosted EC2 runners to managed cloud-hosted runners, an architecture equivalent to <strong>GCP Cloud Build managed pools</strong>. Planned and executed the cutover across multiple pipelines with minimal disruption to engineering teams.</p>
+            <p class="pb-label">What I did</p>
+            <p class="pb-text">Led the migration from <strong>self-hosted EC2 runners to managed cloud-hosted runners</strong>, moving teams onto a setup that scales on demand without anyone looking after the machines underneath.</p>
           </div>
           <div class="proj-block">
             <p class="pb-label">Impact</p>
-            <div class="impact-bar">Eliminated persistent EC2 infrastructure cost</div>
-            <div class="impact-bar">Improved platform scalability with on-demand runner provisioning</div>
-            <div class="impact-bar">Reduced operational overhead and maintenance burden significantly</div>
+            <div class="impact-bar">Lower infrastructure cost and operational overhead</div>
+            <div class="impact-bar">Better scalability for pipeline workloads</div>
           </div>
         </div>
       </div>
@@ -382,51 +412,22 @@ footer{padding:2rem 5vw;border-top:1px solid var(--border);display:flex;align-it
       <div class="project-card">
         <div class="proj-left">
           <p class="proj-num">Project 03</p>
-          <h3 class="proj-title">Deployment Automation and Developer Productivity</h3>
-          <div class="proj-tools">
-            <span class="tag green">GitHub Actions</span><span class="tag muted">Python</span><span class="tag muted">Bash</span><span class="tag muted">PowerShell</span>
-          </div>
+          <h3 class="proj-title">Self-Serve Release Automation</h3>
+          <div class="proj-tools"><span class="tag green">GitHub Actions</span><span class="tag muted">Python</span><span class="tag muted">Bash</span><span class="tag green">Grafana</span></div>
         </div>
         <div class="proj-right">
           <div class="proj-block">
-            <p class="pb-label">The Problem</p>
-            <p class="pb-text">Engineering teams were losing significant time each sprint to manual deployment steps and repetitive operational tasks. This created release risk and pulled engineers away from building product.</p>
+            <p class="pb-label">Problem</p>
+            <p class="pb-text">Teams were spending hours every sprint on manual deployment steps, which added release risk and pulled engineers away from building product.</p>
           </div>
           <div class="proj-block">
-            <p class="pb-label">What I Did</p>
-            <p class="pb-text">Drove end-to-end automation of deployment workflows using <strong>GitHub Actions, Python and Bash</strong>, replacing manual steps with reliable, auditable pipelines. Worked directly with teams to understand where the friction was, then built tooling that gave them confidence to self-serve. Also mentored junior engineers in DevOps and IaC practices and contributed to internal communities of practice.</p>
+            <p class="pb-label">What I did</p>
+            <p class="pb-text">Automated deployment workflows end to end so engineers could <strong>release for themselves with confidence</strong>. Added monitoring and alerting with Prometheus, Grafana and CloudWatch, and mentored junior engineers on DevOps and IaC practice along the way.</p>
           </div>
           <div class="proj-block">
             <p class="pb-label">Impact</p>
-            <div class="impact-bar">Saved an estimated 15 or more hours per sprint across teams</div>
-            <div class="impact-bar">Engineers could self-serve releases without platform team involvement</div>
-            <div class="impact-bar">Reduced release risk through consistent, tested automation</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="proj-left">
-          <p class="proj-num">Project 04</p>
-          <h3 class="proj-title">GCP Infrastructure and Kubernetes Workloads</h3>
-          <div class="proj-tools">
-            <span class="tag accent">GCP</span><span class="tag accent">GKE</span><span class="tag accent">Terraform</span><span class="tag accent">Cloud Build</span>
-          </div>
-        </div>
-        <div class="proj-right">
-          <div class="proj-block">
-            <p class="pb-label">Context</p>
-            <p class="pb-text">Alongside my role at Nationwide, I have been building production-grade GCP capability to complement my existing AWS and Terraform experience, targeting cloud-native platform engineering roles.</p>
-          </div>
-          <div class="proj-block">
-            <p class="pb-label">What I Have Built</p>
-            <p class="pb-text">Deployed <strong>containerised workloads on GKE using the Terraform GCP provider</strong>. Configured VPC networks, IAM policies and Cloud Storage buckets from scratch. Built CI/CD pipelines using Cloud Build and used GCP Operations Suite for monitoring and alerting. All infrastructure provisioned as code using cloud-agnostic Terraform module patterns.</p>
-          </div>
-          <div class="proj-block">
-            <p class="pb-label">Status</p>
-            <div class="impact-bar">Actively developing production-depth GCP capability</div>
-            <div class="impact-bar">Working towards Google Cloud Associate Cloud Engineer, Q3 2026</div>
-            <div class="impact-bar">Terraform modules designed for portability across AWS and GCP</div>
+            <div class="impact-bar">Around 15+ hours saved per sprint across teams</div>
+            <div class="impact-bar">Lower release risk and less manual intervention</div>
           </div>
         </div>
       </div>
@@ -435,29 +436,29 @@ footer{padding:2rem 5vw;border-top:1px solid var(--border);display:flex;align-it
   </div>
 </section>
 
-<!-- EXPERIENCE -->
 <section id="experience">
   <div class="inner">
     <p class="s-eyebrow">Experience</p>
-    <h2>Where I have done<br>the work.</h2>
-    <p class="s-lead">Enterprise environments where I have owned real infrastructure and delivered outcomes that mattered.</p>
+    <h2>Where I have<br>done the work.</h2>
+    <p class="s-lead">Enterprise environments where reliability matters and the people on the other end are engineers.</p>
     <div class="exp-list">
 
       <div class="exp-item">
         <div class="exp-meta">
           <p class="exp-period">May 2024 to Present</p>
           <p class="exp-company">Nationwide Building Society</p>
-          <p class="exp-loc">United Kingdom (FTSE 100)</p>
+          <p class="exp-loc">United Kingdom</p>
         </div>
         <div class="exp-content">
-          <p class="exp-role">DevOps / Platform Engineer</p>
+          <p class="exp-role">DevOps Engineer</p>
           <ul class="exp-points">
-            <li>Designed and deployed scalable, secure cloud infrastructure using <strong>Terraform</strong>, with module patterns directly applicable to GCP provider resources, aligned to enterprise compliance standards</li>
-            <li>Architected and optimised CI/CD pipelines using <strong>GitHub Actions and Jenkins</strong>, reducing deployment failure rates by approximately 30% across 6 or more engineering teams</li>
-            <li>Led strategic migration from self-hosted EC2 runners to managed cloud-hosted runners, reducing infrastructure overhead and improving scalability</li>
-            <li>Drove end-to-end deployment automation saving an estimated <strong>15 or more hours per sprint</strong> across teams, enabling engineers to self-serve releases confidently</li>
-            <li>Built and maintained <strong>Grafana dashboards and alerting pipelines</strong> for production reliability monitoring using CloudWatch and Prometheus</li>
-            <li>Mentored junior engineers in DevOps practices, IaC principles and CI/CD design; contributed to engineering communities of practice</li>
+            <li>Own how software moves from commit to production across <strong>6+ engineering teams</strong> using GitHub Actions, Jenkins and Terraform</li>
+            <li>Cut deployment failure rates by around <strong>30%</strong> through pipeline optimisation and automation</li>
+            <li>Saved an estimated <strong>15+ hours per sprint</strong> with self-serve release automation</li>
+            <li>Led the migration from self-hosted EC2 runners to managed cloud-hosted runners, cutting cost and improving scalability</li>
+            <li>Built monitoring and alerting with Prometheus, Grafana and CloudWatch</li>
+            <li>Designed secure, scalable AWS infrastructure with Terraform, aligned to enterprise compliance standards</li>
+            <li>Mentor junior engineers and contribute to engineering communities of practice</li>
           </ul>
         </div>
       </div>
@@ -471,10 +472,10 @@ footer{padding:2rem 5vw;border-top:1px solid var(--border);display:flex;align-it
         <div class="exp-content">
           <p class="exp-role">Production Database Administrator</p>
           <ul class="exp-points">
-            <li>Managed enterprise-grade production and UAT database environments with <strong>99.99%+ SLA</strong> high-availability requirements</li>
-            <li>Administered AlwaysOn Availability Groups and Windows Failover Clustering, ensuring system stability and zero unplanned downtime</li>
-            <li>Delivered an estimated <strong>20% improvement in query performance</strong> through profiling, indexing and query plan analysis</li>
-            <li>Operated within an ITIL v4-aligned model, contributing to change management, incident resolution and problem management</li>
+            <li>Ran production and UAT database environments with <strong>99.99%+ SLA</strong> requirements</li>
+            <li>Administered AlwaysOn Availability Groups and Windows Failover Clustering with zero unplanned downtime</li>
+            <li>Delivered around <strong>20% faster queries</strong> through profiling, indexing and query plan analysis</li>
+            <li>Worked within an ITIL v4 aligned model across change, incident and problem management</li>
           </ul>
         </div>
       </div>
@@ -488,10 +489,9 @@ footer{padding:2rem 5vw;border-top:1px solid var(--border);display:flex;align-it
         <div class="exp-content">
           <p class="exp-role">Software Engineer</p>
           <ul class="exp-points">
-            <li>Developed backend systems across the full SDLC in Agile environments</li>
-            <li>Automated operational processes using <strong>JavaScript and PowerShell</strong>, reducing manual effort and improving repeatability</li>
-            <li>Implemented CI/CD practices and Git-based version control workflows, building a strong foundation in modern DevOps methodology</li>
-            <li>Produced technical documentation to support maintainability and cross-team collaboration</li>
+            <li>Built backend systems across the full software lifecycle in Agile teams</li>
+            <li>Automated operational processes with JavaScript and PowerShell</li>
+            <li>Introduced CI/CD practices and Git-based workflows, which is where my DevOps path started</li>
           </ul>
         </div>
       </div>
@@ -500,19 +500,40 @@ footer{padding:2rem 5vw;border-top:1px solid var(--border);display:flex;align-it
   </div>
 </section>
 
-<!-- CERTIFICATIONS -->
-<section class="alt-bg">
+<section class="alt-bg" id="recognition">
+  <div class="inner">
+    <p class="s-eyebrow">Recognition</p>
+    <h2>Making great work<br>visible.</h2>
+    <p class="s-lead">Great engineering is only half of a career. The other half is making sure people can see it.</p>
+    <div class="rec-grid">
+      <div class="rec-card">
+        <span class="rec-icon">&#127942;</span>
+        <p class="rec-kicker">Award, 2026</p>
+        <h3 class="rec-title">Rising Star of the Year, Finance and Professional Services</h3>
+        <p class="rec-text">Winner at the Computing Women in Tech Excellence Awards 2026.</p>
+      </div>
+      <div class="rec-card">
+        <span class="rec-icon">&#127908;</span>
+        <p class="rec-kicker">Speaking</p>
+        <h3 class="rec-title">Empower Together</h3>
+        <p class="rec-text">Spoke on &ldquo;Your Work Deserves to Be Seen: Building Visibility and Confidence in Tech&rdquo;. I also mentor junior engineers and take part in engineering communities of practice.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
   <div class="inner">
     <p class="s-eyebrow">Certifications</p>
-    <h2>Certified across<br>cloud and DevOps.</h2>
-    <p class="s-lead">Industry certifications that validate hands-on expertise across infrastructure, CI/CD and cloud platforms.</p>
+    <h2>Certifications<br>and education.</h2>
+    <p class="s-lead">Credentials across infrastructure as code, CI/CD and cloud.</p>
     <div class="certs-grid">
       <div class="cert-card"><div class="cert-badge">&#128736;</div><div><p class="cert-name">Terraform Associate</p><p class="cert-org">HashiCorp</p><span class="cert-status">Certified</span></div></div>
-      <div class="cert-card"><div class="cert-badge">&#9729;</div><div><p class="cert-name">GitHub Actions</p><p class="cert-org">GitHub</p><span class="cert-status">Certified</span></div></div>
+      <div class="cert-card"><div class="cert-badge">&#9889;</div><div><p class="cert-name">GitHub Actions</p><p class="cert-org">GitHub</p><span class="cert-status">Certified</span></div></div>
       <div class="cert-card"><div class="cert-badge">&#128218;</div><div><p class="cert-name">GitHub Foundations</p><p class="cert-org">GitHub</p><span class="cert-status">Certified</span></div></div>
       <div class="cert-card"><div class="cert-badge">&#129302;</div><div><p class="cert-name">GitHub Copilot</p><p class="cert-org">GitHub</p><span class="cert-status">Certified</span></div></div>
-      <div class="cert-card"><div class="cert-badge">&#128640;</div><div><p class="cert-name">Google Cloud Associate Cloud Engineer</p><p class="cert-org">Google Cloud</p><span class="cert-status progress">In Progress, Q3 2026</span></div></div>
-      <div class="cert-card"><div class="cert-badge">&#9728;</div><div><p class="cert-name">AWS Certified Developer</p><p class="cert-org">Amazon Web Services</p><span class="cert-status progress">In Progress</span></div></div>
+      <div class="cert-card"><div class="cert-badge">&#9729;</div><div><p class="cert-name">AWS Certified Developer</p><p class="cert-org">Amazon Web Services</p><span class="cert-status progress">In Progress</span></div></div>
+      <div class="cert-card"><div class="cert-badge">&#127760;</div><div><p class="cert-name">Associate Cloud Engineer</p><p class="cert-org">Google Cloud</p><span class="cert-status progress">Studying</span></div></div>
     </div>
     <div style="margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border)">
       <p class="s-eyebrow">Education</p>
@@ -525,51 +546,63 @@ footer{padding:2rem 5vw;border-top:1px solid var(--border);display:flex;align-it
   </div>
 </section>
 
-<!-- WHAT I OFFER -->
-<section>
+<section class="alt-bg" id="learning">
   <div class="inner">
-    <p class="s-eyebrow">What I Offer</p>
-    <h2>Senior-level capability<br>across the platform stack.</h2>
-    <p class="s-lead">Whether you need cloud infrastructure built properly, pipelines that do not fail, or a platform that helps your engineers move faster, here is where I add value.</p>
-    <div class="offer-grid">
-      <div class="offer-card"><span class="offer-num">01</span><span class="offer-icon">&#9729;</span><p class="offer-title">Multi-Cloud Infrastructure</p><p class="offer-desc">Design and deploy production-grade environments on GCP and AWS using Terraform. Secure, modular and built to scale with your organisation.</p></div>
-      <div class="offer-card"><span class="offer-num">02</span><span class="offer-icon">&#9889;</span><p class="offer-title">CI/CD Pipeline Optimisation</p><p class="offer-desc">Reduce failure rates, improve release velocity and give engineering teams back their time. Proven 30% reduction in deployment failures at a FTSE 100 organisation.</p></div>
-      <div class="offer-card"><span class="offer-num">03</span><span class="offer-icon">&#128230;</span><p class="offer-title">Kubernetes and Containers</p><p class="offer-desc">Deploy and manage containerised workloads on GKE and Kubernetes. Container lifecycle management, registries and orchestration at scale.</p></div>
-      <div class="offer-card"><span class="offer-num">04</span><span class="offer-icon">&#128260;</span><p class="offer-title">Automation at Scale</p><p class="offer-desc">Replace manual, error-prone processes with solid automation. Saved 15 or more hours per sprint at Nationwide through targeted deployment automation.</p></div>
-      <div class="offer-card"><span class="offer-num">05</span><span class="offer-icon">&#128202;</span><p class="offer-title">Observability and Reliability</p><p class="offer-desc">Build monitoring dashboards and alerting pipelines with Grafana, Prometheus, CloudWatch and GCP Operations Suite. Know when things break before users do.</p></div>
-      <div class="offer-card"><span class="offer-num">06</span><span class="offer-icon">&#128101;</span><p class="offer-title">Developer Experience</p><p class="offer-desc">Build the tooling and internal platforms that make engineers faster. Fewer manual steps, faster feedback and systems that work the way teams need them to.</p></div>
+    <p class="s-eyebrow">Currently Learning</p>
+    <h2>Where I am<br>heading next.</h2>
+    <p class="s-lead">AI is a new kind of workload, and it needs strong DevOps thinking. I am building skills in the pipelines, monitoring and safeguards that make AI reliable in production.</p>
+    <div class="learn-grid">
+      <div class="offer-card"><span class="learn-tag">Learning</span><p class="offer-title">LLM Applications</p><p class="offer-desc">How language model applications are built, deployed and kept dependable once real users depend on them.</p></div>
+      <div class="offer-card"><span class="learn-tag">Learning</span><p class="offer-title">AI Agents</p><p class="offer-desc">Agent workflows and the guardrails, observability and controls they need to run safely in production.</p></div>
+      <div class="offer-card"><span class="learn-tag">Learning</span><p class="offer-title">MLOps</p><p class="offer-desc">Applying CI/CD, infrastructure as code and monitoring to model delivery, so ML systems ship as reliably as any other software.</p></div>
+      <div class="offer-card"><span class="learn-tag">Studying</span><p class="offer-title">Google Cloud</p><p class="offer-desc">Working towards the Associate Cloud Engineer certification to pair with my AWS architecture experience.</p></div>
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
+<section>
+  <div class="inner">
+    <p class="s-eyebrow">What I Offer</p>
+    <h2>How I can help<br>your team.</h2>
+    <p class="s-lead">Where I add the most value: platforms that engineers trust and pipelines that do not get in their way.</p>
+    <div class="offer-grid">
+      <div class="offer-card"><span class="offer-num">01</span><span class="offer-icon">&#9729;</span><p class="offer-title">Cloud Infrastructure on AWS</p><p class="offer-desc">Secure, scalable environments built with Terraform and aligned to enterprise compliance standards.</p></div>
+      <div class="offer-card"><span class="offer-num">02</span><span class="offer-icon">&#9889;</span><p class="offer-title">CI/CD Optimisation</p><p class="offer-desc">Fewer failed deployments and faster releases. I cut deployment failure rates by around 30% across 6+ teams.</p></div>
+      <div class="offer-card"><span class="offer-num">03</span><span class="offer-icon">&#128260;</span><p class="offer-title">Release Automation</p><p class="offer-desc">Self-serve releases that give engineers back their time. Around 15+ hours saved per sprint.</p></div>
+      <div class="offer-card"><span class="offer-num">04</span><span class="offer-icon">&#128202;</span><p class="offer-title">Monitoring and Alerting</p><p class="offer-desc">Dashboards and alerts with Prometheus, Grafana and CloudWatch, so you hear about problems before your users do.</p></div>
+      <div class="offer-card"><span class="offer-num">05</span><span class="offer-icon">&#128176;</span><p class="offer-title">Cost and Scalability</p><p class="offer-desc">Moving from self-managed infrastructure to managed services to cut overhead and scale on demand.</p></div>
+      <div class="offer-card"><span class="offer-num">06</span><span class="offer-icon">&#128101;</span><p class="offer-title">Developer Experience</p><p class="offer-desc">Platform decisions made with the engineers on the receiving end in mind, plus mentoring for the next generation.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="contact" class="alt-bg">
   <div class="inner">
     <div class="contact-wrap">
       <p class="s-eyebrow">Get in Touch</p>
-      <h2>Open to the right<br><span style="font-style:italic;color:var(--accent)">opportunity.</span></h2>
-      <p class="s-lead">I am looking for Platform Engineer, Cloud Engineer or Senior DevOps roles, including positions offering visa sponsorship. If you are building something serious, I would like to hear from you.</p>
+      <h2>Let us<br><span style="font-style:italic;color:var(--accent)">talk.</span></h2>
+      <p class="s-lead">Happy to talk DevOps, CI/CD, AI in production or building visibility in tech. Message me on LinkedIn or send an email.</p>
       <div class="contact-links">
         <a href="#" id="email-link" class="contact-link" onclick="this.href='mai'+'lto:'+'chelseandikum'+'@'+'gmail.com';return true;">
           &#9993; <span id="email-display">chelseandikum&#64;gmail&#46;com</span>
         </a>
         <a href="https://www.linkedin.com/in/chelseandikum" target="_blank" rel="noopener" class="contact-link">
-          &#128188; LinkedIn Profile
+          &#128188; LinkedIn
         </a>
       </div>
-      <p class="contact-note">MIET &nbsp;&middot;&nbsp; Manchester, England, United Kingdom &nbsp;&middot;&nbsp; Trilingual: English &middot; French &middot; German</p>
+      <p class="contact-note">MIET &nbsp;&middot;&nbsp; Manchester, UK &nbsp;&middot;&nbsp; English &middot; French &middot; German</p>
     </div>
   </div>
 </section>
 
 <footer>
-  <span class="footer-name">CHELSEA S. NDIKUM &mdash; PLATFORM ENGINEER</span>
+  <span class="footer-name">CHELSEA S. NDIKUM &nbsp;|&nbsp; DEVOPS ENGINEER</span>
   <span class="footer-copy" id="footer-email">chelseandikum&#64;gmail&#46;com</span>
 </footer>
 
 <script>
 window.addEventListener('DOMContentLoaded', function() {
-  var els = document.querySelectorAll('.about-body, .about-chips, .skills-grid, .project-card, .exp-list, .certs-grid, .offer-grid');
+  var els = document.querySelectorAll('.about-body, .about-chips, .skills-grid, .project-card, .exp-list, .rec-grid, .certs-grid, .learn-grid, .offer-grid');
   if ('IntersectionObserver' in window) {
     var obs = new IntersectionObserver(function(entries) {
       entries.forEach(function(e) {
@@ -579,7 +612,7 @@ window.addEventListener('DOMContentLoaded', function() {
           obs.unobserve(e.target);
         }
       });
-    }, {threshold: 0.08});
+    }, {threshold: 0.05});
     els.forEach(function(el) {
       el.style.opacity = '0';
       el.style.transform = 'translateY(20px)';
